@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "CQRS.Domain": {
+      "commandName": "Project"
+    }
+  }
+}
